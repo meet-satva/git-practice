@@ -7,6 +7,6 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("cancel").addEventListener("click", () => {
       document.getElementById("add-cust-form").style.display = "none";
     });
-  
+   console.log("hello world");
   });
   
