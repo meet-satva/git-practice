@@ -1,0 +1,13 @@
+.modal {
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #000;
+    display: none;
+  }
+  
+  .close {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+  }
+  
